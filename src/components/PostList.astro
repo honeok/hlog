@@ -12,21 +12,19 @@ const { entries } = Astro.props
 ---
 
 <ul class="entry-list">
-  {
-    entries.map((entry) => (
-      <li>
-        <article>
-          <div class="entry-meta">
-            <FormattedDate date={entry.data.date} />
-          </div>
-          <h2>
-            <a href={getPostHref(entry.data.id)}>{entry.data.title}</a>
-          </h2>
-          <p>{entry.data.description}</p>
-        </article>
-      </li>
-    ))
-  }
+  {entries.map((entry) => (
+    <li>
+      <article>
+        <div class="entry-meta">
+          <FormattedDate date={entry.data.date} />
+        </div>
+        <h2>
+          <a href={getPostHref(entry.data.id)}>{entry.data.title}</a>
+        </h2>
+        <p>{entry.data.description}</p>
+      </article>
+    </li>
+  ))}
 </ul>
 
 <style>

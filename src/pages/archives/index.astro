@@ -41,22 +41,22 @@ const dateFormatter = new Intl.DateTimeFormat('en-US', {
 
 <SiteLayout title="归档" description="博客文章归档。">
   <h1 class="visually-hidden">归档</h1>
-  <p class="summary">共 {archiveEntries.length} 篇文章，约 {totalWords.toLocaleString('en-US')} 字。</p>
-  {
-    years.map(([year, entries]) => (
-      <section>
-        <h2>{year}</h2>
-        <ul>
-          {entries.map(({ post }) => (
-            <li>
-              <a href={getPostHref(post.data.id)}>{post.data.title}</a>
-              <time datetime={post.data.date.toISOString()}>{dateFormatter.format(post.data.date)}</time>
-            </li>
-          ))}
-        </ul>
-      </section>
-    ))
-  }
+  <p class="summary">
+    共 {archiveEntries.length} 篇文章，约 {totalWords.toLocaleString('en-US')} 字。
+  </p>
+  {years.map(([year, entries]) => (
+    <section>
+      <h2>{year}</h2>
+      <ul>
+        {entries.map(({ post }) => (
+          <li>
+            <a href={getPostHref(post.data.id)}>{post.data.title}</a>
+            <time datetime={post.data.date.toISOString()}>{dateFormatter.format(post.data.date)}</time>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
 </SiteLayout>
 
 <style>

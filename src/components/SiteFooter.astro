@@ -8,27 +8,24 @@ const filingHref = FILING?.href ?? ''
 
 <footer class="page-container" data-has-filing={FILING ? '' : undefined}>
   <span>
-    © {year}{' '}{SITE.author} · <a
-      href="https://creativecommons.org/licenses/by-nc-sa/4.0"
-      target="_blank"
-      rel="license noopener">CC BY-NC-SA 4.0</a
-    >
+    © {year} {SITE.author} ·{' '}
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0" target="_blank" rel="license noopener">
+      CC BY-NC-SA 4.0
+    </a>
   </span>
-  {
-    FILING && (
-      <span>
-        {filingParts.map((part) =>
-          /^\d+$/.test(part) ? (
-            <a href={filingHref} target="_blank" rel="noopener">
-              {part}
-            </a>
-          ) : (
-            part
-          ),
-        )}
-      </span>
-    )
-  }
+  {FILING && (
+    <span>
+      {filingParts.map((part) =>
+        /^\d+$/.test(part) ? (
+          <a href={filingHref} target="_blank" rel="noopener">
+            {part}
+          </a>
+        ) : (
+          part
+        ),
+      )}
+    </span>
+  )}
 </footer>
 
 <style>

@@ -9,13 +9,11 @@ import { NAV_ITEMS, SITE } from '../config'
   </a>
   <nav aria-label="Primary navigation">
     <ul class="nav-list">
-      {
-        NAV_ITEMS.map((item) => (
-          <li>
-            <a href={item.href}>{item.label}</a>
-          </li>
-        ))
-      }
+      {NAV_ITEMS.map((item) => (
+        <li>
+          <a href={item.href}>{item.label}</a>
+        </li>
+      ))}
       <li class="nav-overflow" hidden>
         <button
           class="nav-overflow-toggle"

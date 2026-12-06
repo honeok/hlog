@@ -12,7 +12,9 @@ const { currentPage, lastPage, prev, next } = Astro.props
 <nav aria-label="分页导航">
   <ul>
     <li>{prev && <a href={prev}>{'< Prev'}</a>}</li>
-    <li aria-current="page">{currentPage} of {lastPage}</li>
+    <li aria-current="page">
+      {currentPage} of {lastPage}
+    </li>
     <li>{next && <a href={next}>{'Next >'}</a>}</li>
   </ul>
 </nav>

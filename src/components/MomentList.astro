@@ -17,21 +17,19 @@ const renderedEntries = await Promise.all(
 ---
 
 <ol class="moment-list">
-  {
-    renderedEntries.map(({ entry, Content }) => (
-      <li>
-        <article>
-          <p class="moment-meta">
-            <FormattedDate date={entry.data.date} showTime />
-            <MetaTags tags={entry.data.tags} hrefPrefix="/moments/tags" hideSeparator />
-          </p>
-          <prose-content>
-            <Content />
-          </prose-content>
-        </article>
-      </li>
-    ))
-  }
+  {renderedEntries.map(({ entry, Content }) => (
+    <li>
+      <article>
+        <p class="moment-meta">
+          <FormattedDate date={entry.data.date} showTime />
+          <MetaTags tags={entry.data.tags} hrefPrefix="/moments/tags" hideSeparator />
+        </p>
+        <prose-content>
+          <Content />
+        </prose-content>
+      </article>
+    </li>
+  ))}
 </ol>
 
 <style>
