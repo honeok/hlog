@@ -22,7 +22,7 @@ prose-content :where(th, td) {
 
 prose-content :where(th) {
   color: var(--color-text-strong);
-  font-weight: 620;
+  font-weight: 550;
 }
 
 prose-content :where(td) {

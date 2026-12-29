@@ -35,7 +35,7 @@ prose-content :where(figcaption) {
 
 prose-content :where(summary) {
   color: var(--color-text-strong);
-  font-weight: 620;
+  font-weight: 550;
   cursor: pointer;
 }
 
@@ -45,7 +45,7 @@ prose-content :where(details[open] > summary) {
 
 prose-content :where(dt) {
   color: var(--color-text-strong);
-  font-weight: 620;
+  font-weight: 550;
 }
 
 prose-content :where(dd) {

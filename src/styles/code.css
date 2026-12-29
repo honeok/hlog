@@ -1,6 +1,10 @@
 /* 行内代码样式, 围栏代码块仍由 Astro Shiki 处理 */
-prose-content :where(code, .astro-code, .code-block) {
+prose-content :where(code, pre, samp, .astro-code, .code-block) {
   font-family: var(--font-mono);
+}
+
+prose-content :where(pre, samp, .code-block) {
+  font-weight: 400;
 }
 
 prose-content :where(code):not(:where(pre code)) {

@@ -21,12 +21,12 @@ export default defineConfig({
   fonts: [
     {
       provider: fontProviders.google(),
-      name: 'Noto Serif SC',
-      cssVariable: '--font-serif',
-      weights: ['200 900'],
+      name: 'Noto Sans SC',
+      cssVariable: '--font-sans',
+      weights: ['100 900'],
       styles: ['normal'],
       subsets: ['latin'],
-      fallbacks: ['ui-serif', 'Georgia', 'Times New Roman', 'serif'],
+      fallbacks: ['ui-sans-serif', 'system-ui', 'sans-serif'],
       display: 'swap',
     },
     {
