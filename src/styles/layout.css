@@ -33,7 +33,7 @@ body {
   margin-block: 0 1.75rem;
   color: var(--color-text-strong);
   font-size: 1.25rem;
-  font-weight: 550;
+  font-weight: 500;
 }
 
 /* 默认不显示顶部渐隐层 */

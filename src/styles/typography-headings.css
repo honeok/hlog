@@ -1,7 +1,7 @@
 prose-content :where(h1, h2, h3, h4, h5, h6) {
   margin-block: 1.75rem 0.75rem;
   color: var(--color-text-strong);
-  font-weight: 550;
+  font-weight: 500;
   line-height: 1.35;
   text-wrap: balance;
 }
