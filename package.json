@@ -14,7 +14,7 @@
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "@lucide/astro": "^1.96.0",
-    "astro": "^7.5.3",
+    "astro": "^7.5.4",
     "medium-zoom-next": "^2.0.1",
     "reading-time-estimator": "^2.15.0",
     "satteri": "^0.12.0",
